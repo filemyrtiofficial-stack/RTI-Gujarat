@@ -210,6 +210,18 @@ const departmentToPDFMap: PDFMapping = {
   'RTI Gujarat Water Resources Department': 'RTI_Gujarat_Water_Resources_Department.pdf',
   'RTI Gujarat Women & Child Development Department': 'RTI_Gujarat_Women_&_Child_Development_Department.pdf',
   'RTI Gujarat Youth, Sports & Cultural Activities Department': 'RTI_Gujarat_Youth,_Sports_&_Cultural_Activities_Department.pdf',
+  'RTI Gujarat Food, Civil Supplies & Consumer Affairs Department': 'RTI_Gujarat_Food,_Civil_Supplies_&_Consumer_Affairs_Department.pdf',
+  'RTI Gujarat Ports & Transport Department': 'RTI_Gujarat_Ports_&_Transport_Department.pdf',
+  'RTI Gujarat Climate Change Department': 'RTI_Gujarat_Climate_Change_Department.pdf',
+  'RTI Gujarat Disaster Management Department': 'RTI_Gujarat_Disaster_Management_Department.pdf',
+  'RTI Gujarat Minority Welfare Department': 'RTI_Gujarat_Minority_Welfare_Department.pdf',
+  'RTI Gujarat Co-operation Department': 'RTI_Gujarat_Co-operation_Department.pdf',
+  'RTI Gujarat Fisheries Department': 'RTI_Gujarat_Fisheries_Department.pdf',
+  'RTI Gujarat Animal Husbandry Department': 'RTI_Gujarat_Animal_Husbandry_Department.pdf',
+  'RTI Gujarat Cottage & Rural Industries Department': 'RTI_Gujarat_Cottage_&_Rural_Industries_Department.pdf',
+  'RTI Gujarat Skill Development Department': 'RTI_Gujarat_Skill_Development_Department.pdf',
+  'RTI Gujarat Sports, Youth & Cultural Activities Department': 'RTI_Gujarat_Sports,_Youth_&_Cultural_Activities_Department.pdf',
+  'RTI Gujarat Narmada, Water Resources & Water Supply Department': 'RTI_Gujarat_Narmada,_Water_Resources_&_Water_Supply_Department.pdf',
 };
 
 /**

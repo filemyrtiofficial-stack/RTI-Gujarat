@@ -1,4 +1,4 @@
-﻿import React, { useState, useCallback } from 'react';
+import React, { useState, useCallback } from 'react';
 import { gujaratDepartments as jammuAndKashmirDepartments } from '../../data/rajasthanDepartments';
 import { AnimatedSection } from '../common/AnimatedSection';
 import { PDFDownloadModal } from '../common/PDFDownloadModal';
